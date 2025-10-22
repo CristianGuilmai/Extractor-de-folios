@@ -1,0 +1,14 @@
+venv/
+Tesseract-OCR/
+.env
+__pycache__/
+*.pyc
+*.log
+*.db
+output/
+test/
+test2.py
+test5.py
+test5.spec
+setup.py
+build/
